@@ -57,7 +57,7 @@
           <h2 style="font-size: 1.55rem;">Santhana Stephen Raj</h2>
           <p style="color: var(--primary-cyan); font-size: 0.88rem; font-weight: 700;">Founder & Chief Executive Officer • DecillionX</p>
           <p style="color: var(--text-dim); font-size: 0.78rem; margin-top: 0.25rem;">
-            <i class="fas fa-location-dot" style="color: var(--primary-cyan);"></i> HQ: Indiranagar, Bangalore 560038 • <i class="fas fa-envelope"></i> info@decillionx.com
+            <i class="fas fa-location-dot" style="color: var(--primary-cyan);"></i> Locations: Plano, TX 75025 &amp; Indiranagar, Bangalore 560038 • <i class="fas fa-envelope"></i> info@decillionx.com
           </p>
         </div>
       </div>
@@ -776,7 +776,7 @@
                   ${(e.skills && e.skills.length > 0) ? e.skills.slice(0, 3).map(s => `<span class="tech-tag">${s.name} (${s.level}%)</span>`).join('') : '<span style="color:#64748b;font-size:0.78rem;">General Tech</span>'}
                 </div>
               </td>
-              <td><span class="status-pill ${todayPresentSet.has(e.id) ? 'pill-green' : 'pill-red'}">${todayPresentSet.has(e.id) ? 'Present (Bangalore HQ)' : 'Absent / Not Clocked'}</span></td>
+              <td><span class="status-pill ${todayPresentSet.has(e.id) ? 'pill-green' : 'pill-red'}">${todayPresentSet.has(e.id) ? 'Present (Office)' : 'Absent / Not Clocked'}</span></td>
               <td>
                 <button class="btn btn-xs btn-primary" onclick="inspectUserWorkspace('${e.id}', 'employee')"><i class="fas fa-eye"></i> View Workspace</button>
                 ${!isApproved ? `<button class="btn btn-xs btn-success" onclick="approveEmp('${e.id}')" style="margin-left:4px"><i class="fas fa-check"></i> Approve</button>` : ''}

@@ -126,7 +126,7 @@
           <div class="date-display" id="att-date-now">Loading...</div>
           <div class="clock-display" id="att-clock-time">00:00:00</div>
           <p style="color: var(--text-muted); font-size: 0.82rem;">
-            <i class="fas fa-building" style="color: var(--primary-cyan);"></i> DecillionX HQ - Indiranagar, Bangalore
+            <i class="fas fa-building" style="color: var(--primary-cyan);"></i> DecillionX Offices • Plano, TX 75025 &amp; Indiranagar, Bangalore
             560038
           </p>
           <div class="clock-btn-row">
@@ -475,7 +475,7 @@
         btnIn.disabled = true;
         btnOut.disabled = true;
       } else if (hasClockedIn) {
-        statusText.innerHTML = `🟢 Currently Clocked In at Bangalore HQ. Click Clock Out when finishing work.`;
+        statusText.innerHTML = `🟢 Currently Clocked In. Click Clock Out when finishing work.`;
         btnIn.disabled = true;
         btnOut.disabled = false;
       } else {
@@ -503,7 +503,7 @@
         date: dateStr,
         time: timeStr,
         type,
-        notes: 'Verified HQ Location - Indiranagar, Bangalore 560038'
+        notes: 'Verified Office Location - Indiranagar, Bangalore 560038'
       };
 
       attList.unshift(newRec);
@@ -540,7 +540,7 @@
           <td>${a.date}</td>
           <td><span class="status-pill ${a.type === 'in' ? 'pill-green' : 'pill-amber'}">${a.type === 'in' ? 'Clock In' : 'Clock Out'}</span></td>
           <td><strong style="font-family:var(--font-mono);">${a.time}</strong></td>
-          <td>${a.notes || 'Bangalore HQ'}</td>
+          <td>${a.notes || 'Office Location'}</td>
         </tr>
       `).join('') || '<tr><td colspan="4" style="text-align:center;color:#94a3b8;padding:2rem;">No attendance logs recorded yet.</td></tr>';
     }

@@ -12,7 +12,7 @@
 ## 📌 Executive Overview
 
 - **Founder & CEO:** Santhana Stephen Raj (`info@decillionx.com`)
-- **Offices:** Plano, Texas 75025, United States & Indiranagar, Bangalore 560038, India (HQ)
+- **Offices:** Plano, Texas 75025, United States & Indiranagar, Bangalore 560038, India
 - **Core Specialization:** Custom Enterprise Software, Generative AI & LLM Agents, Multi-Tenant Cloud Architecture, Zero-Trust Cybersecurity VAPT.
 
 ---
@@ -30,7 +30,7 @@
 | ⚖️ **Privacy & Governance** | [`privacy.html`](privacy.html) | DPDP Act 2023 & EU GDPR compliance governance, data privacy policies |
 | 🔐 **Multi-Role Login** | [`login.html`](login.html) | Secure authentication portal for Admin/CEO, Employees, and Enterprise Clients |
 | 👑 **CEO Command Center** | [`admin-dashboard.html`](admin-dashboard.html) | CEO hub for approving pending accounts, attendance, leaves, timesheets, CRM inquiries |
-| 💻 **Employee Workspace** | [`employee-dashboard.html`](employee-dashboard.html) | Live HQ clocking, weekly timesheets, leave applications, assigned projects |
+| 💻 **Employee Workspace** | [`employee-dashboard.html`](employee-dashboard.html) | Live office clocking, weekly timesheets, leave applications, assigned projects |
 | 💼 **Client Portal** | [`client-dashboard.html`](client-dashboard.html) | Project milestones, document repository, multi-currency invoicing, SLA desk |
 
 ---

@@ -87,7 +87,7 @@ const sandboxDemos = {
     title: 'Custom Enterprise ERP & CRM Software Architecture',
     code: `<span class="code-keyword">import</span> { DecillionX, ERPBuilder } <span class="code-keyword">from</span> <span class="code-string">'@decillionx/software-core'</span>;
 
-<span class="code-comment">// Scaffold Enterprise ERP & Inventory Engine for Bangalore HQ</span>
+<span class="code-comment">// Scaffold Enterprise ERP & Inventory Engine</span>
 <span class="code-keyword">const</span> erp = <span class="code-keyword">new</span> ERPBuilder({
   modules: [<span class="code-string">'Inventory'</span>, <span class="code-string">'HRMS'</span>, <span class="code-string">'Finance'</span>, <span class="code-string">'CRM'</span>],
   database: <span class="code-string">'PostgreSQL Cluster (SQLite Fallback)'</span>,
@@ -331,11 +331,11 @@ function initAIChatbot() {
     }
 
     // 5. Office Location & Address
-    if (q.includes('location') || q.includes('address') || q.includes('where') || q.includes('office') || q.includes('plano') || q.includes('texas') || q.includes('usa') || q.includes('bangalore') || q.includes('indiranagar') || q.includes('pincode') || q.includes('560038') || q.includes('city') || q.includes('hq')) {
+    if (q.includes('location') || q.includes('address') || q.includes('where') || q.includes('office') || q.includes('plano') || q.includes('texas') || q.includes('usa') || q.includes('bangalore') || q.includes('indiranagar') || q.includes('pincode') || q.includes('560038') || q.includes('city')) {
       return `<strong>📍 DecillionX Office Locations:</strong><br><br>` +
              `<strong>🇺🇸 United States Office:</strong><br>` +
              `North American Operations, Plano, Texas 75025, United States<br><br>` +
-             `<strong>🇮🇳 India Office (Global HQ):</strong><br>` +
+             `<strong>🇮🇳 India Office:</strong><br>` +
              `Indiranagar, Bangalore 560038, India.<br><br>` +
              `⏰ <strong>Hours:</strong> Monday – Saturday, 9:00 AM – 7:00 PM IST<br>` +
              `📧 <strong>Email:</strong> info@decillionx.com`;
@@ -405,7 +405,7 @@ function initAIChatbot() {
     // 12. Attendance & Employee Management
     if (q.includes('attendance') || q.includes('clock') || q.includes('leave') || q.includes('timesheet') || q.includes('employee tracking') || q.includes('time log')) {
       return `<strong>🕒 Employee Attendance & HR Tracking:</strong><br>` +
-             `Employees log daily attendance (Clock In/Out verified for Bangalore HQ) in the Employee Portal. Weekly timesheets and leave requests are submitted for CEO Santhana Stephen Raj's approval in the Admin Hub.`;
+             `Employees log daily attendance (Clock In/Out verified for office attendance) in the Employee Portal. Weekly timesheets and leave requests are submitted for CEO Santhana Stephen Raj's approval in the Admin Hub.`;
     }
 
     // 13. Pricing & USD Cost Estimates
@@ -448,7 +448,7 @@ function initAIChatbot() {
            `• Ask <strong>"Tell me about DecillionX"</strong> for company profile<br>` +
            `• Ask <strong>"Who is the CEO?"</strong> for founder info<br>` +
            `• Ask <strong>"What services do you offer?"</strong> for ERP & AI solutions<br>` +
-           `• Ask <strong>"Where is your office?"</strong> for Bangalore HQ details<br>` +
+           `• Ask <strong>"Where is your office?"</strong> for our Plano, TX & Bangalore office locations<br>` +
            `• Ask <strong>"How to login?"</strong> for Employee & Client portals<br>` +
            `• Ask <strong>"Pricing"</strong> for USD cost estimates<br>` +
            `• Ask <strong>"Company Structure"</strong> for org hierarchy`;
