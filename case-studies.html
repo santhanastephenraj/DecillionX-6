@@ -5,8 +5,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
   <title>Enterprise Case Studies & Client Success Portfolio | DecillionX</title>
-  <meta name="description" content="Explore real-world enterprise case studies by DecillionX, including Pravaig (Enterprise Website & Web Application Development), multi-tenant ERPs, autonomous AI agents, and cloud microservices.">
-  <meta name="keywords" content="DecillionX case studies, Pravaig case study, enterprise software portfolio, custom web application development, electric mobility software, AI implementation results, custom ERP case study, FinTech microservices migration">
+  <meta name="description"
+    content="Explore real-world enterprise case studies by DecillionX, including Pravaig (Enterprise Website & Web Application Development), multi-tenant ERPs, autonomous AI agents, and cloud microservices.">
+  <meta name="keywords"
+    content="DecillionX case studies, Pravaig case study, enterprise software portfolio, custom web application development, electric mobility software, AI implementation results, custom ERP case study, FinTech microservices migration">
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
   <link rel="canonical" href="https://decillionx.com/case-studies.html">
 
@@ -154,10 +156,21 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   <link rel="stylesheet" href="css/styles.css?v=20261108_android_v3">
   <style>
+    .flex-col {
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+    }
     .client-portfolio-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(330px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(min(330px, 100%), 420px));
+      justify-content: center;
       gap: 1.75rem;
+    }
+    @media (max-width: 768px) {
+      .client-portfolio-grid {
+        grid-template-columns: 1fr;
+      }
     }
     .client-showcase-card {
       padding: 2rem;
@@ -165,6 +178,7 @@
       display: flex;
       flex-direction: column;
       justify-content: space-between;
+      height: 100%;
       cursor: pointer;
       transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.28s ease, box-shadow 0.28s ease;
     }
@@ -192,6 +206,22 @@
       font-size: 1.15rem;
       color: var(--primary-cyan);
       flex-shrink: 0;
+    }
+    .arch-case-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.75rem;
+      align-items: stretch;
+    }
+    @media (max-width: 1120px) {
+      .arch-case-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+    @media (max-width: 720px) {
+      .arch-case-grid {
+        grid-template-columns: 1fr;
+      }
     }
   </style>
   <script>
@@ -261,26 +291,10 @@
     </div>
   </nav>
 
-<!-- ===== HERO SECTION ===== -->
-<header class="hero" style="min-height:55vh; padding-top:140px; padding-bottom:50px;">
-  <div class="container text-center" style="max-width:960px;">
-    <div class="tagline-badge" style="display:inline-block;"><i class="fas fa-trophy"></i> Proven Enterprise Results</div>
-    <h1 style="font-size:clamp(2rem, 4.5vw, 3.2rem); margin-top:0.75rem; font-weight:800; line-height:1.2;">
-      Enterprise <span class="gradient-text">Case Studies & Client Success</span> Portfolio
-    </h1>
-    <p style="color:#cbd5e1; font-size:clamp(0.95rem, 2vw, 1.15rem); line-height:1.7; max-width:820px; margin:1.25rem auto 2rem auto;">
-      Discover how DecillionX delivers measurable business transformation. From automated ERP engines for global manufacturers to high-concurrency microservices processing 45,000 TPS, examine our production outcomes.
-    </p>
-    <div style="display:flex; justify-content:center; gap:1rem; flex-wrap:wrap;">
-      <a href="contact.html" class="btn btn-primary" style="padding:0.85rem 1.8rem; font-size:1rem;"><i class="fas fa-paper-plane"></i> Discuss Your Project Goals</a>
-      <a href="#client-engagements" class="btn btn-outline" style="padding:0.85rem 1.8rem; font-size:1rem;"><i class="fas fa-layer-group"></i> Explore Client Case Studies</a>
-    </div>
-
-    <!-- Quick Stats Bar -->
-    <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(180px, 1fr)); gap:1rem; margin-top:3.5rem; text-align:center;">
-      <div class="glass-card" style="padding:1.25rem;">
-        <h3 style="color:var(--primary-cyan); font-size:1.8rem; font-weight:800; margin:0;">50+</h3>
-        <p style="color:#94a3b8; font-size:0.82rem; margin:0.25rem 0 0 0;">Projects Successfully Delivered</p>
+  <!-- ===== HERO SECTION ===== -->
+  <header class="hero" style="min-height:55vh; padding-top:140px; padding-bottom:50px;">
+    <div class="container text-center" style="max-width:960px;">
+      <div class="tagline-badge" style="display:inline-block;"><i class="fas fa-trophy"></i> Proven Enterprise Results
       </div>
       <h1 style="font-size:clamp(2rem, 4.5vw, 3.2rem); margin-top:0.75rem; font-weight:800; line-height:1.2;">
         Enterprise <span class="gradient-text">Case Studies & Client Success</span> Portfolio
@@ -382,28 +396,30 @@
         </div>
       </article>
 
-    </div>
-  </section>
+      </div>
+    </section>
 
-  <!-- ===== CASE STUDIES SECTION ===== -->
-  <section class="section" style="padding:3rem 0;">
-    <div class="section-header text-center" style="max-width:760px; margin:0 auto 2.5rem auto;">
-      <div class="tagline-badge" style="display:inline-block;"><i class="fas fa-file-contract"></i> Real-World Deliverables</div>
-      <h2 style="font-size:clamp(1.6rem, 3.5vw, 2.3rem); margin-top:0.5rem; font-weight:800;">
-        Architected for Growth: <span class="gradient-text">Enterprise Architecture Case Studies</span>
-      </h2>
-      <p style="color:#94a3b8; font-size:0.95rem; margin-top:0.75rem;">
-        In-depth technical breakdowns of enterprise systems engineered by DecillionX across the United States, India, and global markets.
-      </p>
-    </div>
+    <!-- ===== CASE STUDIES SECTION ===== -->
+    <section class="section" style="padding:3rem 0;">
+      <div class="section-header text-center" style="max-width:760px; margin:0 auto 2.5rem auto;">
+        <div class="tagline-badge" style="display:inline-block;"><i class="fas fa-file-contract"></i> Real-World
+          Deliverables</div>
+        <h2 style="font-size:clamp(1.6rem, 3.5vw, 2.3rem); margin-top:0.5rem; font-weight:800;">
+          Architected for Growth: <span class="gradient-text">Enterprise Architecture Case Studies</span>
+        </h2>
+        <p style="color:#94a3b8; font-size:0.95rem; margin-top:0.75rem;">
+          In-depth technical breakdowns of enterprise systems engineered by DecillionX across the United States, India,
+          and global markets.
+        </p>
+      </div>
 
-      <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(340px, 1fr)); gap:2rem;">
+      <div class="arch-case-grid">
 
         <!-- Case Study 1: Manufacturing Cloud ERP -->
         <div class="glass-card flex-col"
           style="padding:2.25rem; justify-content:space-between; border-top:3px solid var(--primary-cyan);">
           <div>
-            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:1rem;">
+            <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:1rem;">
               <span class="tagline-badge" style="font-size:0.72rem; margin:0;"><i class="fas fa-industry"></i>
                 Manufacturing & Supply Chain</span>
               <span style="color:var(--accent-emerald); font-weight:700; font-size:0.85rem;"><i
@@ -441,7 +457,7 @@
         <div class="glass-card flex-col"
           style="padding:2.25rem; justify-content:space-between; border-top:3px solid var(--primary-violet);">
           <div>
-            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:1rem;">
+            <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:1rem;">
               <span class="tagline-badge" style="font-size:0.72rem; margin:0;"><i class="fas fa-brain"></i> Enterprise
                 AI & GenAI</span>
               <span style="color:var(--accent-emerald); font-weight:700; font-size:0.85rem;"><i class="fas fa-bolt"></i>
@@ -479,7 +495,7 @@
         <div class="glass-card flex-col"
           style="padding:2.25rem; justify-content:space-between; border-top:3px solid var(--accent-emerald);">
           <div>
-            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:1rem;">
+            <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:1rem;">
               <span class="tagline-badge" style="font-size:0.72rem; margin:0;"><i class="fas fa-building-columns"></i>
                 FinTech & Banking</span>
               <span style="color:var(--accent-emerald); font-weight:700; font-size:0.85rem;"><i
@@ -517,7 +533,7 @@
         <div class="glass-card flex-col"
           style="padding:2.25rem; justify-content:space-between; border-top:3px solid var(--accent-amber);">
           <div>
-            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:1rem;">
+            <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:1rem;">
               <span class="tagline-badge" style="font-size:0.72rem; margin:0;"><i class="fas fa-heart-pulse"></i>
                 Healthcare & HIPAA</span>
               <span style="color:var(--accent-emerald); font-weight:700; font-size:0.85rem;"><i
@@ -555,7 +571,7 @@
         <div class="glass-card flex-col"
           style="padding:2.25rem; justify-content:space-between; border-top:3px solid #ff0080;">
           <div>
-            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:1rem;">
+            <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:1rem;">
               <span class="tagline-badge" style="font-size:0.72rem; margin:0;"><i class="fas fa-cart-shopping"></i>
                 Retail & E-Commerce</span>
               <span style="color:var(--accent-emerald); font-weight:700; font-size:0.85rem;"><i class="fas fa-fire"></i>
@@ -593,7 +609,7 @@
         <div class="glass-card flex-col"
           style="padding:2.25rem; justify-content:space-between; border-top:3px solid var(--primary-cyan);">
           <div>
-            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:1rem;">
+            <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:1rem;">
               <span class="tagline-badge" style="font-size:0.72rem; margin:0;"><i class="fas fa-shield-halved"></i>
                 Cybersecurity & VAPT</span>
               <span style="color:var(--accent-emerald); font-weight:700; font-size:0.85rem;"><i class="fas fa-lock"></i>
@@ -662,7 +678,7 @@
           <div
             style="background:rgba(255,255,255,0.02); border:1px solid rgba(255,255,255,0.07); padding:1.5rem; border-radius:14px;">
             <div style="color:var(--accent-purple); font-size:1.5rem; margin-bottom:0.75rem;"><i
-                class="fas fa-shield-check"></i></div>
+                class="fas fa-shield-halved"></i></div>
             <h3 style="font-size:1.05rem; font-weight:700; color:#fff; margin-bottom:0.5rem;">Zero-Trust &amp; NDA
               Governance</h3>
             <p style="color:#cbd5e1; font-size:0.88rem; line-height:1.6; margin-bottom:0.5rem;">
@@ -845,22 +861,22 @@
         </div>
       </div>
 
-      <!-- Bottom Bar -->
-      <div
-        style="border-top:1px solid rgba(255,255,255,0.08); padding-top:1.5rem; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:1rem; font-size:0.84rem; color:#94a3b8;">
-        <div>
-          © 2026 <strong>DecillionX Global Tech Solutions</strong>. All Rights Reserved. Plano, Texas, USA ·
-          Indiranagar, Bangalore, India.
-        </div>
-        <div style="display:flex; gap:1.25rem; align-items:center;">
-          <a href="privacy.html" style="color:#94a3b8; text-decoration:none;">Privacy Policy</a>
-          <a href="mailto:info@decillionx.com"
-            style="color:var(--primary-cyan); text-decoration:none;">info@decillionx.com</a>
-          <a href="https://www.linkedin.com/company/decillionx/" target="_blank" rel="noopener noreferrer"
-            style="color:#0a66c2; text-decoration:none; font-weight:700;"><i class="fab fa-linkedin"></i> LinkedIn</a>
+        <!-- Bottom Bar -->
+        <div
+          style="border-top:1px solid rgba(255,255,255,0.08); padding-top:1.5rem; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:1rem; font-size:0.84rem; color:#94a3b8;">
+          <div>
+            © 2026 <strong>DecillionX Global Tech Solutions</strong>. All Rights Reserved. Plano, Texas, USA ·
+            Indiranagar, Bangalore, India.
+          </div>
+          <div style="display:flex; gap:1.25rem; align-items:center;">
+            <a href="privacy.html" style="color:#94a3b8; text-decoration:none;">Privacy Policy</a>
+            <a href="mailto:info@decillionx.com"
+              style="color:var(--primary-cyan); text-decoration:none;">info@decillionx.com</a>
+            <a href="https://www.linkedin.com/company/decillionx/" target="_blank" rel="noopener noreferrer"
+              style="color:#0a66c2; text-decoration:none; font-weight:700;"><i class="fab fa-linkedin"></i> LinkedIn</a>
+          </div>
         </div>
       </div>
-    </div>
   </footer>
 
   <!-- ===== MOBILE NAVIGATION DRAWER ===== -->
@@ -912,111 +928,112 @@
   </div>
 
   <script src="js/particle-canvas.js"></script>
-  <script src="js/main.js?v=20261208_pravaig"></script>
+  <script src="js/main.js"></script>
 
 <!-- ===== FULL CASE STUDY MODAL ===== -->
 <div class="modal-overlay" id="case-study-modal" onclick="if(event.target===this) closeCaseStudyModal()">
   <div class="modal-box" style="max-width:860px; padding:2.5rem;">
-    <button class="modal-close" type="button" onclick="closeCaseStudyModal()" aria-label="Close case study">&times;</button>
+    <button class="modal-close" type="button" onclick="closeCaseStudyModal()"
+      aria-label="Close case study">&times;</button>
     <div id="case-study-modal-body"></div>
   </div>
 </div>
 
 <script>
-const CLIENT_CASE_STUDIES = {
-  pravaig: {
-    title: 'Pravaig – Enterprise Website & Web Application Development',
-    client: 'Pravaig',
-    industry: 'Automotive | Electric Mobility | Advanced Engineering',
-    engagement: 'Custom Software Development',
-    status: 'Successfully Delivered',
-    about: 'Pravaig is an Indian electric mobility and advanced engineering company focused on developing innovative electric vehicle platforms and next-generation mobility solutions.',
-    overview: [
-      'DecillionX partnered with Pravaig to deliver a comprehensive digital platform designed to strengthen its online presence, showcase its advanced product portfolio, and streamline business enquiry management.',
-      'The engagement involved developing a modern, responsive corporate website alongside a dedicated web application to support internal content administration and business enquiry workflows.',
-      'Our engineering team delivered an integrated digital solution combining frontend development, backend engineering, content management capabilities, application functionality, and deployment.'
-    ],
-    challenges: [
-      'Modernizing the corporate digital experience.',
-      'Organizing diverse product offerings through dedicated website pages.',
-      'Improving accessibility of product specifications and information.',
-      'Establishing structured enquiry submission and management workflows.',
-      'Enabling internal teams to manage and update website content efficiently.',
-      'Implementing appropriate security and access management controls.'
-    ],
-    solutions: [
-      {
-        heading: 'Corporate Website Development',
-        items: [
-          'Responsive, multi-page website architecture.',
-          'Dedicated product and business information pages.',
-          'Dynamic content presentation and multimedia integration.',
-          'Search engine-friendly website structure.'
-        ]
-      },
-      {
-        heading: 'Custom Web Application Development',
-        items: [
-          'Dedicated internal application for business operations.',
-          'Secure staff authentication and role-based access.',
-          'Centralized enquiry management.',
-          'Enquiry assignment, status tracking, and internal notes.',
-          'Administrative functionality and reporting.'
-        ]
-      },
-      {
-        heading: 'Content Management System',
-        items: [
-          'Centralized content administration.',
-          'Product specifications and media management.',
-          'Content editing, preview, and publishing workflows.',
-          'Controlled content access and administration.'
-        ]
-      },
-      {
-        heading: 'Backend Engineering & Integration',
-        items: [
-          'Backend application development.',
-          'Database design and management.',
-          'Application workflow implementation.',
-          'Data processing and system integration.'
-        ]
-      },
-      {
-        heading: 'Quality Assurance & Deployment',
-        items: [
-          'Functional and integration testing.',
-          'Responsive compatibility validation.',
-          'Application security implementation.',
-          'Production deployment and technical handover.'
-        ]
-      }
-    ],
-    techStack: ['Next.js', 'TypeScript', 'Node.js', 'PostgreSQL', 'Headless CMS', 'Cloud Infrastructure'],
-    deliverables: [
-      'Corporate website development.',
-      'Product portfolio website architecture.',
-      'Custom web application.',
-      'Content management functionality.',
-      'Business enquiry management system.',
-      'Backend application and database implementation.',
-      'Security and quality assurance.',
-      'Deployment and technical handover.'
-    ],
-    impact: [
-      "Through this engagement, DecillionX delivered a unified digital platform supporting Pravaig's corporate communication and internal business operations.",
-      'The solution established a scalable digital foundation, improved product information organization, enabled structured enquiry management, and simplified website content administration.'
-    ]
-  }
-};
+  const CLIENT_CASE_STUDIES = {
+    pravaig: {
+      title: 'Pravaig – Enterprise Website & Web Application Development',
+      client: 'Pravaig',
+      industry: 'Automotive | Electric Mobility | Advanced Engineering',
+      engagement: 'Custom Software Development',
+      status: 'Successfully Delivered',
+      about: 'Pravaig is an Indian electric mobility and advanced engineering company focused on developing innovative electric vehicle platforms and next-generation mobility solutions.',
+      overview: [
+        'DecillionX partnered with Pravaig to deliver a comprehensive digital platform designed to strengthen its online presence, showcase its advanced product portfolio, and streamline business enquiry management.',
+        'The engagement involved developing a modern, responsive corporate website alongside a dedicated web application to support internal content administration and business enquiry workflows.',
+        'Our engineering team delivered an integrated digital solution combining frontend development, backend engineering, content management capabilities, application functionality, and deployment.'
+      ],
+      challenges: [
+        'Modernizing the corporate digital experience.',
+        'Organizing diverse product offerings through dedicated website pages.',
+        'Improving accessibility of product specifications and information.',
+        'Establishing structured enquiry submission and management workflows.',
+        'Enabling internal teams to manage and update website content efficiently.',
+        'Implementing appropriate security and access management controls.'
+      ],
+      solutions: [
+        {
+          heading: 'Corporate Website Development',
+          items: [
+            'Responsive, multi-page website architecture.',
+            'Dedicated product and business information pages.',
+            'Dynamic content presentation and multimedia integration.',
+            'Search engine-friendly website structure.'
+          ]
+        },
+        {
+          heading: 'Custom Web Application Development',
+          items: [
+            'Dedicated internal application for business operations.',
+            'Secure staff authentication and role-based access.',
+            'Centralized enquiry management.',
+            'Enquiry assignment, status tracking, and internal notes.',
+            'Administrative functionality and reporting.'
+          ]
+        },
+        {
+          heading: 'Content Management System',
+          items: [
+            'Centralized content administration.',
+            'Product specifications and media management.',
+            'Content editing, preview, and publishing workflows.',
+            'Controlled content access and administration.'
+          ]
+        },
+        {
+          heading: 'Backend Engineering & Integration',
+          items: [
+            'Backend application development.',
+            'Database design and management.',
+            'Application workflow implementation.',
+            'Data processing and system integration.'
+          ]
+        },
+        {
+          heading: 'Quality Assurance & Deployment',
+          items: [
+            'Functional and integration testing.',
+            'Responsive compatibility validation.',
+            'Application security implementation.',
+            'Production deployment and technical handover.'
+          ]
+        }
+      ],
+      techStack: ['Next.js', 'TypeScript', 'Node.js', 'PostgreSQL', 'Headless CMS', 'Cloud Infrastructure'],
+      deliverables: [
+        'Corporate website development.',
+        'Product portfolio website architecture.',
+        'Custom web application.',
+        'Content management functionality.',
+        'Business enquiry management system.',
+        'Backend application and database implementation.',
+        'Security and quality assurance.',
+        'Deployment and technical handover.'
+      ],
+      impact: [
+        "Through this engagement, DecillionX delivered a unified digital platform supporting Pravaig's corporate communication and internal business operations.",
+        'The solution established a scalable digital foundation, improved product information organization, enabled structured enquiry management, and simplified website content administration.'
+      ]
+    }
+  };
 
-function openCaseStudyModal(id) {
-  const cs = CLIENT_CASE_STUDIES[id];
-  const modal = document.getElementById('case-study-modal');
-  const body = document.getElementById('case-study-modal-body');
-  if (!cs || !modal || !body) return;
+  function openCaseStudyModal(id) {
+    const cs = CLIENT_CASE_STUDIES[id];
+    const modal = document.getElementById('case-study-modal');
+    const body = document.getElementById('case-study-modal-body');
+    if (!cs || !modal || !body) return;
 
-  body.innerHTML = `
+    body.innerHTML = `
     <div style="display:flex; flex-wrap:wrap; align-items:center; gap:0.6rem; margin-bottom:0.75rem;">
       <span class="tagline-badge" style="font-size:0.72rem; margin:0;">${cs.industry}</span>
       <span class="status-pill pill-green" style="font-size:0.74rem;"><i class="fas fa-circle-check"></i> ${cs.status}</span>
@@ -1081,15 +1098,15 @@ function openCaseStudyModal(id) {
     </div>
   `;
 
-  modal.classList.add('active');
-  document.body.style.overflow = 'hidden';
-}
+    modal.classList.add('active');
+    document.body.style.overflow = 'hidden';
+  }
 
-function closeCaseStudyModal() {
-  const modal = document.getElementById('case-study-modal');
-  if (modal) modal.classList.remove('active');
-  document.body.style.overflow = '';
-}
+  function closeCaseStudyModal() {
+    const modal = document.getElementById('case-study-modal');
+    if (modal) modal.classList.remove('active');
+    document.body.style.overflow = '';
+  }
 
 document.addEventListener('keydown', (e) => {
   if (e.key === 'Escape') closeCaseStudyModal();
