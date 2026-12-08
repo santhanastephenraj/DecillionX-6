@@ -426,11 +426,13 @@ function initAIChatbot() {
     }
 
     // 15. Portfolio & Case Studies
-    if (q.includes('portfolio') || q.includes('case study') || q.includes('lakshmi') || q.includes('techbridge') || q.includes('nalanda') || q.includes('example') || q.includes('project')) {
+    if (q.includes('portfolio') || q.includes('case study') || q.includes('pravaig') || q.includes('automotive') || q.includes('electric') || q.includes('lakshmi') || q.includes('techbridge') || q.includes('nalanda') || q.includes('example') || q.includes('project')) {
       return `<strong>🏆 Enterprise Portfolio Highlights:</strong><br>` +
-             `1️⃣ <strong>Lakshmi Industries:</strong> AI ERP System ($220,000 Engagement)<br>` +
-             `2️⃣ <strong>TechBridge Solutions:</strong> Multi-Tenant Cloud SaaS Billing Engine ($150,000 Engagement)<br>` +
-             `3️⃣ <strong>Nalanda Law Firm:</strong> AI Document Intelligence Engine ($120,000 Engagement)`;
+             `1️⃣ <strong>Pravaig:</strong> Enterprise Website &amp; Web Application Development (Automotive &amp; Electric Mobility)<br>` +
+             `2️⃣ <strong>Lakshmi Industries:</strong> AI ERP System ($220,000 Engagement)<br>` +
+             `3️⃣ <strong>TechBridge Solutions:</strong> Multi-Tenant Cloud SaaS Billing Engine ($150,000 Engagement)<br>` +
+             `4️⃣ <strong>Nalanda Law Firm:</strong> AI Document Intelligence Engine ($120,000 Engagement)<br><br>` +
+             `👉 Explore full details on our <a href="case-studies.html#pravaig" style="color:var(--primary-cyan);font-weight:bold;">Case Studies</a> page.`;
     }
 
     // 16. How to Start / Hire Us
